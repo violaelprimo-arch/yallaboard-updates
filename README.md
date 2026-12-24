@@ -1,2 +1,2 @@
-# yallaboard-updates
-YallaBoard Pro installers and updates
+# YallaBoard Pro
+مثبت البرنامج وملفات التحديث.
